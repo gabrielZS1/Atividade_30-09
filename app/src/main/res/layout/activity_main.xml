@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <View
+        android:id="@+id/view_center"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_centerHorizontal="true"
+        />
+
+    <TextView
+        android:id="@+id/paragrafo1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Olá, Gabriel, Gustavo e Henrique"
+        android:layout_marginStart="16dp"
+        android:textSize="15dp"
+        />
+
+    <TextView
+        android:id="@+id/paragrafo2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/paragrafo1"
+        android:text="O que vamos aprender hoje?"
+        android:layout_marginStart="16dp"
+        android:textSize="20dp"
+        android:layout_marginTop="16dp"
+        android:textStyle="bold"
+        />
+
+    <ImageView
+        android:id="@+id/imagem_development"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/paragrafo2"
+        android:src="@drawable/image_development"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@+id/view_center"
+        />
+    <ImageView
+        android:id="@+id/imagem_design"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/paragrafo2"
+        android:src="@drawable/image_design"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentEnd="true"
+        android:layout_toEndOf="@+id/view_center"
+        />
+    <ImageView
+        android:id="@+id/imagem_ai"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/imagem_development"
+        android:src="@drawable/image_ai"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@+id/view_center"
+        />
+    <ImageView
+        android:id="@+id/image_explorer"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/imagem_design"
+        android:src="@drawable/image_explore"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentEnd="true"
+        android:layout_toEndOf="@+id/view_center"
+        />
+
+
+    <TextView
+        android:id="@+id/paragrafo3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imagem_ai"
+        android:text="Cursos populares"
+        android:layout_marginStart="16dp"
+        android:textSize="16dp"
+        android:layout_marginTop="32dp"
+        />
+
+    <TextView
+        android:id="@+id/paragrafo4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/image_explorer"
+        android:text="ver todos"
+        android:layout_marginStart="16dp"
+        android:textSize="16dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="32dp"
+        android:textStyle="bold"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="69dp"
+        android:background="@drawable/image_background"
+        android:layout_below="@+id/paragrafo4"
+        android:layout_marginTop="32dp"
+        android:layout_margin="16dp"
+
+
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Desenvolvimento Android"
+        android:layout_below="@+id/paragrafo4"
+        android:layout_marginTop="42dp"
+        android:layout_marginStart="25dp"
+        android:textSize="16dp"
+        android:textStyle="bold"
+
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="95dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:layout_below="@+id/paragrafo4"
+        android:layout_alignParentEnd="true"
+        />
+
+
+
+
+
+
+    </RelativeLayout>
